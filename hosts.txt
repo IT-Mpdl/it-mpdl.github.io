@@ -1,3 +1,8 @@
+||xcai.pro^
+||webhook.site^
+||api.db-ip.com^
+||api.deepseek.com^
+||open.bigmodel.cn^
 bv.wkxpu.co=
 bv.wkxpu.com
 ||workers.dev^
