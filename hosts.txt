@@ -1,3 +1,4 @@
+search.app.goo.gl
 ||xcai.pro^
 ||webhook.site^
 ||api.db-ip.com^
